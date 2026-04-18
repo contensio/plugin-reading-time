@@ -1,0 +1,10 @@
+{
+    "name": "Reading Time",
+    "slug": "reading-time",
+    "version": "1.0.0",
+    "description": "Calculates and displays estimated reading time in the post meta row. No database required.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "requires_contensio": "2.0.0",
+    "provider": "Contensio\\Plugins\\ReadingTime\\ReadingTimeServiceProvider"
+}

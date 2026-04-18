@@ -1,0 +1,22 @@
+{
+    "name": "contensio/plugin-reading-time",
+    "description": "Reading time plugin for Contensio — estimates and displays reading time in the post meta row.",
+    "type": "contensio-plugin",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "contensio/core": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Plugins\\ReadingTime\\": "src/"
+        }
+    },
+    "extra": {
+        "contensio": {
+            "providers": [
+                "Contensio\\Plugins\\ReadingTime\\ReadingTimeServiceProvider"
+            ]
+        }
+    }
+}
