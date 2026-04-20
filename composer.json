@@ -1,6 +1,6 @@
 {
     "name": "contensio/plugin-reading-time",
-    "description": "Reading time plugin for Contensio — estimates and displays reading time in the post meta row.",
+    "description": "Reading time plugin for Contensio - estimates and displays reading time in the post meta row.",
     "type": "contensio-plugin",
     "license": "MIT",
     "require": {

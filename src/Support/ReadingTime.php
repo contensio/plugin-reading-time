@@ -26,7 +26,7 @@ class ReadingTime
 
     /**
      * Build a plain-text corpus from the translation and all content blocks.
-     * Works by JSON-encoding the blocks array and stripping any HTML/tags —
+     * Works by JSON-encoding the blocks array and stripping any HTML/tags -
      * this captures text across all block types without coupling to each type's schema.
      */
     private static function extractText(Content $content, ContentTranslation $translation): string

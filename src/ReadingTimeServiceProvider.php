@@ -10,6 +10,8 @@ use Illuminate\Support\ServiceProvider;
 
 class ReadingTimeServiceProvider extends ServiceProvider
 {
+    protected string $ns = 'contensio-reading-time';
+
     public function boot(): void
     {
         Hook::add('contensio/frontend/post-meta', function (Content $content, ContentTranslation $translation): string {

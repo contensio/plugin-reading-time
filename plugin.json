@@ -4,7 +4,7 @@
     "description": "Calculates and displays estimated reading time in the post meta row. No database required.",
     "author": "Contensio",
     "author_url": "https://contensio.com",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "provider": "Contensio\\Plugins\\ReadingTime\\ReadingTimeServiceProvider",
     "autoload": {
         "psr-4": {
